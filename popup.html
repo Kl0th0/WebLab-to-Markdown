@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>WebLab to Markdown</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { width: 270px; margin: 0; padding: 16px; font: 14px/1.45 system-ui, sans-serif; }
+  label { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 10px; }
+  input { margin: 3px 0 0; }
+  small { display: block; opacity: .7; }
+  button { width: 100%; padding: 9px; border: 0; border-radius: 6px; background: #2b6a92; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+  button:hover { background: #225676; }
+  button:disabled { opacity: .45; cursor: default; }
+  p { margin: 10px 0 0; }
+  p:empty { display: none; }
+</style>
+<label><input type="checkbox" id="images"><span>Put images inside the file<small>Off: images stay links that need a WebLab sign-in</small></span></label>
+<label><input type="checkbox" id="answers"><span>Include my saved answers</span></label>
+<button id="go" disabled>Download .md</button>
+<p id="note" role="status"></p>
+<script src="popup.js"></script>
+</html>
