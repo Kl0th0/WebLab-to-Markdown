@@ -90,3 +90,7 @@ The questions belong to TU Delft and the course staff. Use exports for your own 
 | `popup.html`, `popup.js` | The toolbar popup |
 
 There is no build step: edit a file, then click **Reload** next to the extension in `about:debugging`.
+
+## Credits
+
+Inspired by [WebLab-TUD-DL](https://github.com/emre9690/WebLab-TUD-DL) for Chrome by [emre9690](https://github.com/emre9690). This is a separate Firefox version with its own code.
