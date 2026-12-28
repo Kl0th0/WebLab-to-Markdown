@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://addons.mozilla.org/firefox/addon/weblab-to-markdown/"><b>Install from Firefox Add-ons</b></a>
+</p>
+
+<p align="center">
   <img src="docs/popup.png" width="330" alt="The extension popup, with two checkboxes and a Download .md button">
 </p>
 
@@ -39,13 +43,15 @@ The Markdown file on the left, and the same file in a Markdown viewer on the rig
 
 ## Install
 
-Requires Firefox 142 or newer.
+Requires Firefox 142 or newer on a computer.
 
-1. Download this repository (**Code → Download ZIP**) and unzip it.
-2. Open `about:debugging#/runtime/this-firefox` in Firefox.
-3. Click **Load Temporary Add-on** and select `manifest.json` from the unzipped folder.
+**[Install from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/weblab-to-markdown/)** (recommended): open the page and click **Add to Firefox**. Updates install automatically.
 
-Firefox removes temporary add-ons when it restarts, so you need to repeat steps 2 and 3 afterwards. Installing it permanently requires a version signed by Mozilla.
+### Install from a file
+
+1. Download the `.xpi` file from the [latest release](https://github.com/Kl0th0/WebLab-to-Markdown/releases/latest).
+2. Open `about:addons` in Firefox.
+3. Click the gear icon, choose **Install Add-on From File** and select the `.xpi`.
 
 ## Use
 
@@ -89,7 +95,13 @@ The questions belong to TU Delft and the course staff. Use exports for your own 
 | `content.js` | Runs the export on the WebLab page |
 | `popup.html`, `popup.js` | The toolbar popup |
 
-There is no build step: edit a file, then click **Reload** next to the extension in `about:debugging`.
+There is no build step. To run your own copy:
+
+1. Download or clone this repository.
+2. Open `about:debugging#/runtime/this-firefox` in Firefox.
+3. Click **Load Temporary Add-on** and select `manifest.json`.
+
+After editing a file, click **Reload** next to the extension. Firefox removes temporary add-ons when it restarts.
 
 ## Credits
 
